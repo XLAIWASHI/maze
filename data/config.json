@@ -1,0 +1,32 @@
+{
+    "maze": {
+        "width": 31,
+        "height": 31, 
+        "cell_size": 24
+    },
+    "window": {
+        "fps": 60,
+        "height": 80
+    },
+    "colors": {
+        "black": [0, 0, 0],
+        "white": [255, 255, 255],
+        "green": [0, 255, 0],
+        "red": [255, 0, 0],
+        "purple": [128, 0, 128],
+        "blue": [0, 0, 255],
+        "pink": [255, 192, 203],
+        "cyan": [0, 255, 255]
+    },
+    "buttons": {
+        "astar": {"text": "A*"},
+        "dfs": {"text": "dfs"},
+        "button_gap": 20,
+        "button_height": 50,
+        "button_width": 100
+    },
+    "movement": {
+        "move_delay_ms": 100, 
+        "auto_step_delay_ms": 100
+    }
+}
